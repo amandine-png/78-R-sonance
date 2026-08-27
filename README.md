@@ -1,1 +1,1 @@
-# 78-R-sonance
+# 78-Résonance
